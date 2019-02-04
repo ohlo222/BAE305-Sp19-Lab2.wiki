@@ -13,9 +13,14 @@ Part 1: Tinning
 * Sponge or wet paper towel
 
 Part 2: Soldering and Building
-* RedBoard- programmed with arduino
+* RedBoard- programmed with Arduino
 * Breadboard
-*
+* Mini modular breadboard
+* Breadboard power supply stick
+* Pair of 65 mm rubber wheels
+* Shadow chassis
+* Pair of 140 RPM gearmotors
+* Motor Driver (TB6612 h-bridge)
 
 List materials used in the lab (not the testing equipment, but that used to build the lab project)
 # Assembly Procedures
