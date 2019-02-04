@@ -36,7 +36,8 @@ List materials used in the lab (not the testing equipment, but that used to buil
 9. Before moving onto attaching the top and bottom parts of the chassis, install the battery pack in the middle of the board.
 10. From there, attach the nub caster to the bottom back portion of the bottom chassis where this part will actually sit under the board and will snap right in to its designated place.
 11. Next, attach the side struts to the bottom chassis, making sure that you are putting force but not shoving the plastic through each hole, avoiding damage.
-12. The top chassis attached
+12. The top chassis attaches to the four side struts already in place to the bottom chassis. In the center of the top plate, make sure to bring all of the wires through including the ones attached to the tires and line followers. 
+13. 
 
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
