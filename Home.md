@@ -40,13 +40,13 @@ List materials used in the lab (not the testing equipment, but that used to buil
 13. We then obtained a half bread board and attached the power supply stick along with the TB6612 h-bridge to it.
 14.Our Arduino was already installed on our chassis, so we followed the given wiring chart to complete the setup of our robot. A photo has been attached below.
 
-#Test Equipment
+# Test Equipment
 Arduino
 
-#Test Procedures
+# Test Procedures
 After finishing the assembly of our robot, our group then connected it to a laptop running a program on Arduino. This was the ultimate test to see if we had built and wired the robot correctly, because if our wheels didn't turn as the program was ran then there was an error.
 
-#Test Results
+# Test Results
 The end goal was to get the wheels of our robot to spin so that our robot would move, and it successfully did.
 
 # Discussion
