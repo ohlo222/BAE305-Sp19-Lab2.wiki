@@ -11,6 +11,7 @@ Part 1: Tinning
 * Soldering iron
 * Solder
 * Sponge or wet paper towel
+![img_5326](https://user-images.githubusercontent.com/46691831/52249358-a8108e80-28c0-11e9-8db3-94d23b468175.jpg)
 
 Part 2: Soldering and Building
 * RedBoard- programmed with Arduino
