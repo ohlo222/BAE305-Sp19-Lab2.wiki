@@ -35,6 +35,7 @@ List materials used in the lab (not the testing equipment, but that used to buil
 7. For this stage, start off by attaching the two line follower boards to the line follower mount in the designated spots signified by the pegs sticking out on one side.
 8. To finish off this part, place and snap the line follower mount plate on top of the line followers to secure their position. From there, attach the 3-wire jumper cables to each line follower. It is best if you put them in the same order as each wire color signifies where they should be connect to on the breadboard and what their role is. Eventually the wires are attached to the line follower as described: left wire goes to GND, middle wire goes to VCC and the right wire goes to OUT.
 9. Before moving onto attaching the top and bottom parts of the chassis, install the battery pack in the middle of the board.
+![img_5327](https://user-images.githubusercontent.com/46691831/52251371-743a6680-28ca-11e9-880b-632eab4998fd.jpg)
 10. From there, attach the nub caster to the bottom back portion of the bottom chassis where this part will actually sit under the board and will snap right in to its designated place.
 11. Next, attach the side struts to the bottom chassis, making sure that you are putting force but not shoving the plastic through each hole, avoiding damage.
 12. The top chassis attaches to the four side struts already in place to the bottom chassis. In the center of the top plate, make sure to bring all of the wires through including the ones attached to the tires and line followers. 
