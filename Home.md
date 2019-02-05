@@ -42,6 +42,7 @@ List materials used in the lab (not the testing equipment, but that used to buil
 14.Our Arduino was already installed on our chassis, so we followed the given wiring chart to complete the setup of our robot. Photo is attached below but instead of using Arduino pins 7 and 8, we used Arduino pins A0 and A1.
 <img width="691" alt="screen shot 2019-02-04 at 10 06 18 pm" src="https://user-images.githubusercontent.com/46691831/52251138-54ef0980-28c9-11e9-8f9d-1ae50f480d55.png">
 15. Attached below are images of our final robot. 
+
 ![img_5334](https://user-images.githubusercontent.com/46691831/52251309-20c81880-28ca-11e9-9781-c42e4fedbb39.jpg)
 ![img_5335](https://user-images.githubusercontent.com/46691831/52251319-30476180-28ca-11e9-8a46-999d0239bca5.jpg)
 
