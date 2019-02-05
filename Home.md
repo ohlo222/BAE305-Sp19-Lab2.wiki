@@ -37,20 +37,17 @@ List materials used in the lab (not the testing equipment, but that used to buil
 10. From there, attach the nub caster to the bottom back portion of the bottom chassis where this part will actually sit under the board and will snap right in to its designated place.
 11. Next, attach the side struts to the bottom chassis, making sure that you are putting force but not shoving the plastic through each hole, avoiding damage.
 12. The top chassis attaches to the four side struts already in place to the bottom chassis. In the center of the top plate, make sure to bring all of the wires through including the ones attached to the tires and line followers. 
-13. 
+13. We then obtained a half bread board and attached the power supply stick along with the TB6612 h-bridge to it.
+14.Our Arduino was already installed on our chassis, so we followed the given wiring chart to complete the setup of our robot. A photo has been attached below.
 
-Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
-1. This is step 1.
-2. This is step 2.
-3. This is step 3.
-I am now including an image as an example: 
-![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
-# Test Equipment
-List multimeters and other equipment used for testing and creating results.
-# Test Procedures
-How did you test the system to get your results
-# Test Results
-What are your results?
+#Test Equipment
+Arduino
+
+#Test Procedures
+After finishing the assembly of our robot, our group then connected it to a laptop running a program on Arduino. This was the ultimate test to see if we had built and wired the robot correctly, because if our wheels didn't turn as the program was ran then there was an error.
+
+#Test Results
+The end goal was to get the wheels of our robot to spin so that our robot would move, and it successfully did.
+
 # Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+Through trial and error, our group correctly assembled the robot. Although it took us a couple of tries to get it running due to incorrect wiring, we completed the task successfully.
