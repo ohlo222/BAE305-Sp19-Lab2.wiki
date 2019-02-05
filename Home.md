@@ -1,6 +1,6 @@
 # Lab 2 - Soldering and Reverse Engineering
 
-## By: Olivia Lohre
+## By: Olivia Lohre and Chrissy Witt
 # Summary
 The goal of this lab was to learn the techniques associated with soldering circuit components as well as how to build a robot model based on a set of instructions and a finished replica. The idea behind reverse engineering is that by examining and taking apart a product, this helps better understand how the parts are put together in order to make the whole. The outcome of this lab resulted in a finished robot that is able to used sensors to have the ability to follow a black line on the floor.
 
