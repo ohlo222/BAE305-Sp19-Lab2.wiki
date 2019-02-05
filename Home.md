@@ -39,7 +39,9 @@ List materials used in the lab (not the testing equipment, but that used to buil
 11. Next, attach the side struts to the bottom chassis, making sure that you are putting force but not shoving the plastic through each hole, avoiding damage.
 12. The top chassis attaches to the four side struts already in place to the bottom chassis. In the center of the top plate, make sure to bring all of the wires through including the ones attached to the tires and line followers. 
 13. We then obtained a half bread board and attached the power supply stick along with the TB6612 h-bridge to it.
-14.Our Arduino was already installed on our chassis, so we followed the given wiring chart to complete the setup of our robot. Photos are attached below.
+14.Our Arduino was already installed on our chassis, so we followed the given wiring chart to complete the setup of our robot. Photo is attached below but instead of using Arduino pins 7 and 8, we used Arduino pins A0 and A1.
+<img width="691" alt="screen shot 2019-02-04 at 10 06 18 pm" src="https://user-images.githubusercontent.com/46691831/52251138-54ef0980-28c9-11e9-8f9d-1ae50f480d55.png">
+15. Attached below are images of our final robot. 
 ![img_5334](https://user-images.githubusercontent.com/46691831/52249401-f9208280-28c0-11e9-9242-92dd9747f312.jpg)
 ![img_5335](https://user-images.githubusercontent.com/46691831/52249423-181f1480-28c1-11e9-81ca-c17765db1fdb.jpg)
 
